@@ -12,6 +12,7 @@ from transforms3d.euler import quat2euler
 
 import time
 import math
+import threading  # Добавлен импорт
 
 
 def main():
@@ -49,6 +50,9 @@ class Drone:
 
         self._sim_ultrasonic = None
         
+        # Блокировка для безопасного доступа к клиенту из нескольких потоков
+        self._client_lock = threading.Lock()
+        
         print("process started")
 
     def connect(self, ip, port):
@@ -64,7 +68,9 @@ class Drone:
         self._control = MultirotorControl(self.__tcp_transmitter)
         time.sleep(2)
 
-        self._client = SimClient(address=self.__HOST, port=self.__SIM_PORT)
+        # Инициализируем клиент с блокировкой
+        with self._client_lock:
+            self._client = SimClient(address=self.__HOST, port=self.__SIM_PORT)
 
         self._height_timer = LoopingTimer(interval=1/50, callback=self.calculate_height_rc, name="height_timer")
         self._rc_timer = LoopingTimer(interval=1/50, callback=self.transmit_rc_to_sim, name="rc_timer")
@@ -555,9 +561,11 @@ class Drone:
 
 
     def sim_kinematics_callback(self):
-        self._sim_kinematics = self._client.get_kinametics_data()
-        self._sim_img = self._client.get_camera_capture() #new
-        self._sim_ultrasonic = self._client.get_range_data(rangefinder_id = 0, range_min = 0.15, range_max = 4, is_clear = True, range_error = 0.0003)
+        # Используем блокировку при обращении к клиенту
+        with self._client_lock:
+            self._sim_kinematics = self._client.get_kinametics_data()
+            self._sim_img = self._client.get_camera_capture() #new
+            self._sim_ultrasonic = self._client.get_range_data(rangefinder_id = 0, range_min = 0.15, range_max = 4, is_clear = True, range_error = 0.0003)
 
 
     def get_sim_kinematics(self):
@@ -639,15 +647,27 @@ class Drone:
         return self._aruco_img
     
     def image_processing_callback(self): 
+        # Обработка изображения не требует доступа к клиенту, 
+        # используем уже полученное изображение из кэша
+        img_aruco = self._sim_img.copy() if self._sim_img is not None else None
+        img_blob = self._sim_img.copy() if self._sim_img is not None else None
+        
+        if img_aruco is not None:
+            self._aruco_data, self._camera_pose_aruco_data, self._aruco_img = process_aruco(img_aruco)
 
-        img_aruco = self._sim_img.copy()
-        img_blob = self._sim_img.copy()
-        self._aruco_data, self._camera_pose_aruco_data, self._aruco_img = process_aruco(img_aruco)
+            if self._aruco_img is None:
+                self._aruco_img = img_aruco
 
-        if self._aruco_img is None:
-            self._aruco_img = img_aruco
+        if img_blob is not None:
+            self._blob_data, self._blob_img = process_blob(img_blob)
+            if self._blob_img is None:
+                self._blob_img = img_blob
 
-        self._blob_data, self._blob_img = process_blob(img_blob)
-        if self._blob_img is None:
-            self._blob_img = img_blob
-
+    def setLedColor(self, rgb):
+        # Используем блокировку при обращении к клиенту
+        with self._client_lock:
+            return self._client.set_Diod(float(rgb[0]), float(rgb[1]), float(rgb[2]))
+        
+    def callEventAction(self):
+        with self._client_lock:
+            return self._client.call_event_action()

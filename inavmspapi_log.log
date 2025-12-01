@@ -1,0 +1,1119 @@
+INFO:root:tcp connect
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xe8\x03\xe8\x03\xe8\x03\x1f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe8\x03\xdc\x05\xd0\x07\xe8\x03\xe8\x03#')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe1\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1e')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe1\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1e')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xe1\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x1e')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xdf\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05 ')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xdf\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05 ')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xdf\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05 ')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xdf\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05 ')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xdb\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05$')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xdb\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05$')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xda\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05%')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xd3\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05,')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xd3\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05,')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xd3\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05,')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xc2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05=')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xc7\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x058')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xc6\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x059')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xc2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05=')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xaf\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05P')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xad\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05R')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xad\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05R')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xb4\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05K')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xb0\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05O')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xb0\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05O')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xb3\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05L')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xb3\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05L')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xb5\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05J')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xb4\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05K')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xba\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05E')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xba\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05E')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xba\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05E')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xbc\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05C')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xc3\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05<')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xc1\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05>')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xc2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05=')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xcb\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x054')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xc8\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x057')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xcc\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x053')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xca\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x055')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xd2\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05-')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xcf\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x050')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b"$M<\x0e\xc8\xdc\x05\xdc\x05\xd8\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\'")
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b"$M<\x0e\xc8\xdc\x05\xdc\x05\xd8\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x05\'")
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xcf\x05\xdc\x05\xd0\x07\xe8\x03\xdc\x050')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xd0\x07\xdc\x05\xd0\x07\xe8\x03\xdc\x05-')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xd6\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05*')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xd7\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05+')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b"$M<\x0e\xc8\xdc\x05\xdc\x05\xdb\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\'")
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b"$M<\x0e\xc8\xdc\x05\xdc\x05\xdb\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\'")
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xdd\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05!')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xdd\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05!')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xdc\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05 ')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xd8\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05$')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xc9\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x055')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xc9\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x055')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b"$M<\x0e\xc8\xdc\x05\xdc\x05\xdb\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\'")
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xd2\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05.')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xd2\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05.')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\x98\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xac\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05P')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\xa5\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05Y')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\x93\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05o')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\x8c\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05p')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\x8c\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05p')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05r\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x8e')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05s\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x8f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05L\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xb0')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05E\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xb9')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05Q\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xad')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05S\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xaf')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05@\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xbc')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05M\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xb1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05M\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xb1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05H\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xb4')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05I\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xb5')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05M\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xb1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05M\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xb1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05S\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xaf')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05S\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xaf')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05U\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa9')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05Z\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa6')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05U\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa9')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05_\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa3')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05a\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05p\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x8c')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05u\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x89')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05p\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x8c')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05q\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x8d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05u\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x89')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05r\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x8e')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05t\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x88')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05s\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x8f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05t\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x88')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05r\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x8e')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05t\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x88')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05p\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x8c')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05r\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x8e')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05q\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x8d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05m\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x91')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05s\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x8f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05n\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x92')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05n\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x92')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05p\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x8c')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05j\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x96')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05j\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x96')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05l\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x90')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05l\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x90')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05l\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x90')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05m\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x91')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05m\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x91')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05m\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x91')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05n\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x92')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05n\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x92')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05n\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x92')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05n\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x92')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05n\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x92')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05o\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x93')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05n\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x92')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05o\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x93')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05n\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x92')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05o\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x93')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05n\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x92')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05o\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x93')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05o\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x93')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05n\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x92')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05p\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x8c')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05m\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x91')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05o\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x93')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05n\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x92')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05n\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x92')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05n\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x92')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05o\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x93')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05l\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x90')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05n\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x92')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05n\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x92')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05l\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x90')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05m\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x91')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05m\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x91')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05m\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x91')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05l\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x90')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05l\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x90')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05l\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x90')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05l\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x90')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05l\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x90')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05l\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x90')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05l\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x90')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05l\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x90')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05l\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x90')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05m\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x91')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05l\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x90')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05l\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x90')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05j\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x96')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05j\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x96')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05j\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x96')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05j\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x96')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05j\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x96')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05j\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x96')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05j\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x96')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05j\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x96')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05d\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x98')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05d\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x98')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05d\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x98')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05d\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x98')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05c\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05d\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x98')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05d\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x98')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05c\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05d\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x98')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05c\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05c\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05c\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05c\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05c\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05c\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05c\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05c\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05c\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05c\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05c\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05c\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05c\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05d\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x98')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05c\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05c\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05c\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05c\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9f')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05d\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x98')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05d\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x98')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05d\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x98')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05d\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x98')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05d\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x98')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05d\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x98')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05d\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x98')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05f\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9a')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05j\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x96')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05j\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x96')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05j\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x96')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05j\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x96')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05j\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x96')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05j\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x96')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05j\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x96')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05j\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x96')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05j\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x96')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05j\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x96')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05k\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x97')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05h\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x94')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05i\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x95')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05g\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9b')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05e\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x99')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05`\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9c')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05a\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9d')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05b\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\x9e')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05[\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa7')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05_\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa3')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05^\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa2')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05Z\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa6')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\\\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa0')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\\\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa0')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05Z\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa6')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05[\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa7')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05[\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa7')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05Z\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa6')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05[\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa7')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05[\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa7')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05[\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa7')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\\\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa0')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\\\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa0')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\\\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa0')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\\\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa0')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\\\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa0')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\\\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa0')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05^\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa2')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05^\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa2')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05^\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa2')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05^\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa2')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05^\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa2')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05^\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa2')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05^\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa2')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05^\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa2')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05^\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa2')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05^\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa2')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05^\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa2')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05\\\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa0')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05^\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa2')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05^\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa2')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05^\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa2')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05^\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa2')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05^\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa2')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05^\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa2')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05^\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa2')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05]\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa1')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05^\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa2')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05^\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa2')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
+INFO:root:RAW message sent by tcp: bytearray(b'$M<\x0e\xc8\xdc\x05\xdc\x05^\x06\xdc\x05\xd0\x07\xe8\x03\xdc\x05\xa2')
+INFO:root:Recived msg_header: b'$'; msg: b'M>'
