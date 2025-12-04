@@ -26,7 +26,7 @@ def main():
     try:
 
         while True:
-            print(client.callEventAction())
+            print(client.setShoot(0.15))
             time.sleep(1)
     except Exception as err:
         print(f"[ERROR] {err}")

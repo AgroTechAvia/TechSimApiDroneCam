@@ -668,6 +668,6 @@ class Drone:
         with self._client_lock:
             return self._client.set_Diod(float(rgb[0]), float(rgb[1]), float(rgb[2]))
         
-    def callEventAction(self):
+    def setShoot(self, time = 0):
         with self._client_lock:
             return self._client.call_event_action()
