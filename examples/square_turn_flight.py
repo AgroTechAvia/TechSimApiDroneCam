@@ -14,14 +14,7 @@ def main():
 
      # подключение
     client.connect(ip, port)
-    # включаем моторы
-    client.armDrone()
-
-    time.sleep(2.0)
-    # включаем пежим удержания позиции
-    client.posholdOn()
-
-    time.sleep(2.0)
+    
     # взлет
     client.takeoff()
    
@@ -48,12 +41,6 @@ def main():
     client.boarding()
 
     time.sleep(1)
-
-    client.disarmDrone()
-
-    time.sleep(1)
-
-    client.posholdOff()
 
     client.disconnect()
 

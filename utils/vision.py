@@ -19,30 +19,43 @@ def process_blob(img):
     hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
     
     # HSV для тренировок
-    # color_ranges = {
-    # '0': [   # red
-    #     (np.array([0, 80, 100]), np.array([0, 255, 255]))
-    # ],
-    # '1': [   # green
-    #     (np.array([30, 60, 200]), np.array([45, 130, 255])),  
-    # ],
-    # '2': [   # blue  
-    #     (np.array([95, 100, 80]), np.array([115, 255, 200])),  
-    # ]
-    # }
-    
-    # HSV для отборочного этапа
     color_ranges = {
     '0': [   # red
-        (np.array([0, 80, 90]), np.array([13, 255, 255]))
+        (np.array([0, 230, 70]), np.array([7, 255, 200]))
     ],
     '1': [   # green
-        (np.array([30, 150, 150]), np.array([70, 255, 255])),  
+        (np.array([30, 100, 100]), np.array([70, 255, 255])),  
     ],
     '2': [   # blue  
-        (np.array([90, 100, 100]), np.array([170, 255, 255])),  
+        (np.array([95, 100, 80]), np.array([115, 255, 200])),  
     ]
     }
+    
+    # # HSV для отборочного этапа
+    # color_ranges = {
+    # '0': [   # red
+    #     (np.array([0, 80, 90]), np.array([13, 255, 255]))
+    # ],
+    # '1': [   # green
+    #     (np.array([30, 150, 150]), np.array([70, 255, 255])),  
+    # ],
+    # '2': [   # blue  
+    #     (np.array([90, 100, 100]), np.array([170, 255, 255])),  
+    # ]
+    # }
+
+    # # HSV для финального этапа
+    # color_ranges = {
+    # '0': [   # red
+    #     (np.array([0, 80, 90]), np.array([13, 255, 255]))
+    # ],
+    # '1': [   # green
+    #     (np.array([40, 70, 180]), np.array([70, 255, 255])),  
+    # ],
+    # '2': [   # blue  
+    #     (np.array([90, 100, 100]), np.array([170, 255, 255])),  
+    # ]
+    # }
 
     blobs = []  
     all_contours_info = []
@@ -162,3 +175,7 @@ def process_aruco(img):
                 })
 
     return aruco_data, camera_pose_aruco, cv_image_with_markers
+
+def resolution_changes(img, new_size):
+     image = cv2.resize(img, new_size, interpolation=cv2.INTER_LINEAR)
+     return image

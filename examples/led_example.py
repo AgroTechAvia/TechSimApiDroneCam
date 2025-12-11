@@ -4,11 +4,6 @@ import time
 ip = '127.0.0.1'
 port = "1233"
 
-color_red = [255, 0, 0]
-color_green = [0, 255, 0]
-color_blue = [0, 0, 255]
-
-color_black = [0, 0, 0]
 
 def main():
     client = Drone()
@@ -20,13 +15,14 @@ def main():
     try:
 
         while True:
-            client.setLedColor(color_red)
+            # client.setDiod(r, g, b)
+            client.setDiod(255, 0, 0)
             time.sleep(1)
-            client.setLedColor(color_green)
+            client.setDiod(0, 255, 0)
             time.sleep(1)
-            client.setLedColor(color_blue)
+            client.setDiod(0, 0, 255)
             time.sleep(1)
-            client.setLedColor(color_black)
+            client.setDiod(0, 0, 0)
             time.sleep(1)
     except Exception as err:
         print(f"[ERROR] {err}")
