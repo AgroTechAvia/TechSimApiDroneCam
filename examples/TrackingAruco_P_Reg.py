@@ -66,15 +66,6 @@ client = Drone()
 # Подключаемся
 client.connect(ip, port)
 
-# Сбрасываем скорости
-client.setVelXYYaw(0, 0, 0)
-
-client.armDrone()
-
-time.sleep(2.0)
-
-client.posholdOn()
-
 time.sleep(2.0)
 
 # Взлет

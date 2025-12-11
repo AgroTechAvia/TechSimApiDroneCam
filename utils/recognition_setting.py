@@ -2,10 +2,10 @@ import cv2.aruco as aruco
 
 import numpy as np
 
-fx = 275.0  # x-axis focal length
-fy = 275.0  # н-axis focal length
-cx = 320.0   # optical center x-axis
-cy = 240.0   # optical center н-axis
+fx = 150  # x-axis focal length
+fy = 150 # н-axis focal length
+cx = 320.0 / 2  # optical center x-axis
+cy = 240.0 / 2  # optical center н-axis
 
 camera_matrix = np.array([[fx, 0, cx],
                           [0, fy, cy],

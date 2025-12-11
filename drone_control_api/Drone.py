@@ -7,7 +7,7 @@ from .pid import PID
 from typing import Iterable
 
 from utils.utils import LoopingTimer, sim_to_api_distance, vel_to_rc_signal
-from utils.vision import process_aruco, process_blob #new
+from utils.vision import process_aruco, process_blob, resolution_changes
 from transforms3d.euler import quat2euler
 
 import time
@@ -84,7 +84,13 @@ class Drone:
         self._sim_kinematics_timer.start()
         self._height_timer.start()
         self._rc_timer.start()
-        self._image_processing_timer.start() #new
+        self._image_processing_timer.start()
+
+        time.sleep(1)
+        self.armDrone()
+        time.sleep(1)
+        self.posholdOn()
+
 
     def disconnect(self):
         self._sim_kinematics_timer.stop()
@@ -130,7 +136,8 @@ class Drone:
         return True
     
     def getUltrasonic(self):
-        return self._sim_ultrasonic
+        distance = [{'value': self._sim_ultrasonic * 100}]
+        return distance 
 
 
         
@@ -345,8 +352,12 @@ class Drone:
             self._rpy_vel_data = (1500, 1500, 1500)
 
     def getOdomOpticflow(self):
-        x, y = self._odom0_xy
-        return [x, y, self._altitude]
+        kin = self.get_sim_kinematics()
+        x, y = self._world_xy(kin)
+        last_x, last_y = self._odom0_xy
+        odom_x = x - last_x
+        odom_y = y - last_y
+        return [odom_x, odom_y, self._altitude]
 
     def gotoXYdrone(self, x, y):
         return self.go_to_xy("base_link", x, y)
@@ -507,7 +518,8 @@ class Drone:
                 return False
             if not self._sleep_until(deadline, PERIOD):
                 return False
-
+            
+        self.disarmDrone()
         # На земле — успех (ждать фактического нуля не обязательно: контур дотянет сам)
         return True
 
@@ -564,7 +576,7 @@ class Drone:
         # Используем блокировку при обращении к клиенту
         with self._client_lock:
             self._sim_kinematics = self._client.get_kinametics_data()
-            self._sim_img = self._client.get_camera_capture() #new
+            self._sim_img = self._client.get_camera_capture(camera_id=0) #выбор камеры 0-передняя 1-нижняя
             self._sim_ultrasonic = self._client.get_range_data(rangefinder_id = 0, range_min = 0.15, range_max = 4, is_clear = True, range_error = 0.0003)
 
 
@@ -649,25 +661,34 @@ class Drone:
     def image_processing_callback(self): 
         # Обработка изображения не требует доступа к клиенту, 
         # используем уже полученное изображение из кэша
-        img_aruco = self._sim_img.copy() if self._sim_img is not None else None
-        img_blob = self._sim_img.copy() if self._sim_img is not None else None
+
+        sim_image = self._sim_img.copy() if self._sim_img is not None else None
+        camera_img = resolution_changes(sim_image, (320, 240))
+
+        img_aruco = camera_img.copy() if self._sim_img is not None else None
+        img_blob = camera_img.copy() if self._sim_img is not None else None
         
         if img_aruco is not None:
-            self._aruco_data, self._camera_pose_aruco_data, self._aruco_img = process_aruco(img_aruco)
+            self._aruco_data, self._camera_pose_aruco_data, aruco_img = process_aruco(img_aruco)
 
-            if self._aruco_img is None:
-                self._aruco_img = img_aruco
+            if aruco_img is None:
+                self._aruco_img = sim_image
+            else:
+                self._aruco_img = resolution_changes(aruco_img, (640, 480))
+
 
         if img_blob is not None:
-            self._blob_data, self._blob_img = process_blob(img_blob)
-            if self._blob_img is None:
-                self._blob_img = img_blob
+            self._blob_data, blob_img = process_blob(img_blob)
+            if blob_img is None:
+                self._blob_img = sim_image
+            else:
+                self._blob_img = resolution_changes(blob_img, (640, 480))
 
-    def setLedColor(self, rgb):
+    def setDiod(self, r, g, b):
         # Используем блокировку при обращении к клиенту
         with self._client_lock:
-            return self._client.set_Diod(float(rgb[0]), float(rgb[1]), float(rgb[2]))
+            return self._client.set_Diod(float(r), float(g), float(b))
         
-    def setShoot(self, time = 0):
+    def setShoot(self, time):
         with self._client_lock:
             return self._client.call_event_action()

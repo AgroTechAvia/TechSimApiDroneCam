@@ -14,14 +14,10 @@ def main():
     client = Drone()
 
     client.connect(ip, port)
-    client.armDrone()
-    time.sleep(2.0)
-    # включаем пежим удержания позиции
-    client.posholdOn()
-
     time.sleep(2.0)
     # взлет
     client.takeoff()
+    time.sleep(7.0)
 
     try:
 
