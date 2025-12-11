@@ -162,3 +162,7 @@ def process_aruco(img):
                 })
 
     return aruco_data, camera_pose_aruco, cv_image_with_markers
+
+def resolution_changes(img, new_size):
+     image = cv2.resize(img, new_size, interpolation=cv2.INTER_LINEAR)
+     return image
