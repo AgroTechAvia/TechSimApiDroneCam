@@ -1,2 +1,0 @@
-drone_control_api
-utils
